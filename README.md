@@ -1,14 +1,14 @@
-#Atlas Portfolio Website
+Atlas Portfolio Website
 
-#A simple personal portfolio built with HTML & CSS, hosted on Vercel.
+A simple personal portfolio built with HTML & CSS, hosted on Vercel.
 
-#Features
+Features
 - About Me section
 - Projects showcase
 - Skills list
 - Contact info
 
-#Future Plans
+Future Plans
 - Add Unity WebGL demo
 - SQL project repo links
 - Interactive UI with JavaScript
