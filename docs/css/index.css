@@ -1,56 +1,78 @@
-	body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-      color: #333;
-    }
-    header {
-      color: #fff;
-      padding: 1rem 0;
-      text-align: center;
-    }
-	header .logo {
-      width: 250px;
-      height: auto;
-	  align: left;
-    }
-    nav a {
-      color: #fff;
-      margin: 0 1rem;
-      text-decoration: none;
-    }
-    nav a:hover {
-      text-decoration: underline;
-    }
-    .container {
-      width: 80%;
-      max-width: 900px;
-      margin: 2rem auto;
-      background: #fff;
-      padding: 2rem;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    }
-    h1, h2 {
-      color: #333;
-    }
-    .project {
-      margin-bottom: 2rem;
-    }
-    footer {
-      text-align: center;
-      margin-top: 2rem;
-      padding: 1rem;
-      color: #fff;
-    }
-	#particles-js {
-		position: fixed;
-		top: 0;
-		left: 0;
-		width: 100vw;
-		height: 100vh;
-		z-index: -1;
-		background: linear-gradient(to bottom, #a18cd1 0%, #4a457e 50%, #1a1a40 100%);
-	}
+/* Base */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+  background: linear-gradient(to bottom, #a18cd1 0%, #4a457e 50%, #1a1a40 100%);
+}
 
+/* Header */
+header {
+  color: #fff;
+  padding: 1rem 0;
+  text-align: center;
+  position: relative;
+  z-index: 1; /* above particles */
+}
+header .logo {
+  width: 250px;
+  height: auto;
+}
+
+/* Navigation */
+nav a {
+  color: #fff;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Containers */
+.container {
+  width: 80%;
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 1; /* above particles */
+}
+
+/* Headings */
+h1, h2 {
+  color: #333;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  padding: 1rem;
+  color: #fff;
+  position: relative;
+  z-index: 1; /* above particles */
+}
+
+/* Particle background */
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: transparent;
+  z-index: 0; /* below content but above body bg */
+}
+
+/* Ensure canvas fills div */
+#particles-js canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
