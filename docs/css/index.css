@@ -29,7 +29,7 @@ header .logo {
 }
 
 /* ==============================
-   Navigation (Desktop)
+   Navigation
 ============================== */
 nav {
   display: flex;
@@ -51,15 +51,18 @@ nav a:hover {
   opacity: 0.7;
 }
 
+/* ==============================
+   Hamburger Menu
+============================== */
 .hamburger {
-  display: flex; /* always visible */
+  display: none; /* hidden by default (desktop) */
   flex-direction: column;
   cursor: pointer;
   gap: 5px;
   position: absolute;
   top: 1.5rem;
   right: 1.5rem;
-  z-index: 3; /* make sure it's above particles */
+  z-index: 3;
 }
 
 .hamburger span {
@@ -70,7 +73,7 @@ nav a:hover {
   transition: all 0.3s ease;
 }
 
-/* Optional animation when active */
+/* Animate into X when active */
 .hamburger.active span:nth-child(1) {
   transform: rotate(45deg) translateY(8px);
 }
@@ -81,24 +84,28 @@ nav a:hover {
   transform: rotate(-45deg) translateY(-8px);
 }
 
-/* Mobile nav menu */
-.nav-links {
-  display: none;
-  position: absolute;
-  top: 60px;
-  right: 1.5rem;
-  background: rgba(0,0,0,0.85);
-  padding: 1rem;
-  border-radius: 8px;
-  flex-direction: column;
-  gap: 1rem;
-  z-index: 2; /* stays above particles */
-}
+/* Mobile nav */
+@media (max-width: 768px) {
+  nav {
+    display: none; /* hide default nav */
+    flex-direction: column;
+    gap: 1rem;
+    background: rgba(0, 0, 0, 0.85);
+    position: absolute;
+    top: 60px;
+    right: 1.5rem;
+    padding: 1rem;
+    border-radius: 8px;
+  }
 
-.nav-links.show {
-  display: flex;
-}
+  nav.show {
+    display: flex;
+  }
 
+  .hamburger {
+    display: flex; /* only show on mobile */
+  }
+}
 
 /* ==============================
    Containers
@@ -154,5 +161,5 @@ footer {
   height: 100%;
   background: transparent;
   z-index: 0;
-  pointer-events: none; /* ensures clicks go through */
+  pointer-events: none;
 }
