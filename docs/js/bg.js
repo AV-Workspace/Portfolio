@@ -1,30 +1,84 @@
-particlesJS("particles-js", {
+tsParticles.load("particles-js", {
+  background: {
+    color: "transparent"
+  },
   particles: {
-    number: { value: 80, density: { enable: true, value_area: 800 } },
-    color: { value: "#ffffff" },
-    shape: { type: "circle" },
-    opacity: { value: 0.5 },
-    size: { value: 3, random: true },
-    line_linked: {
-      enable: true,
-      distance: 150,
-      color: "#ffffff",
-      opacity: 0.4,
-      width: 1
+    number: {
+      value: 120,
+      density: {
+        enable: true,
+        area: 1000
+      }
     },
-    move: { enable: true, speed: 2 }
+    color: {
+      value: ["#00ffcc", "#00ccff", "#9900ff", "#ff33cc"]
+    },
+    shape: {
+      type: "star"
+    },
+    opacity: {
+      value: 0.5,
+      random: {
+        enable: true,
+        minimumValue: 0.2
+      },
+      animation: {
+        enable: true,
+        speed: 0.5,
+        minimumValue: 0.1,
+        sync: false
+      }
+    },
+    size: {
+      value: { min: 2, max: 4 },
+      animation: {
+        enable: true,
+        speed: 2,
+        minimumValue: 1,
+        sync: false
+      }
+    },
+    move: {
+		enable: true,
+		speed: 1,
+		direction: "top",
+		random: true,
+		straight: false,
+	},
+links: {
+  enable: true,
+  distance: 80,     // how far apart particles can be and still connect
+  color: "random",  // line color
+  opacity: 0.4,      // line transparency
+  width: 2           // line thickness
+}
   },
   interactivity: {
-    detect_on: "window",
     events: {
-      onhover: { enable: true, mode: "repulse" },
-      onclick: { enable: true, mode: "push" },
+      onHover: {
+        enable: true,
+        mode: ["bubble", "grab"]
+      },
+      onClick: {
+        enable: false
+      },
       resize: true
     },
     modes: {
-      repulse: { distance: 100, duration: 0.4 },
-      push: { particles_nb: 4 }
+      bubble: {
+        distance: 250,
+        size: 8,
+        duration: 2,
+        opacity: 0.8,
+        speed: 2
+      },
+      grab: {
+        distance: 150,
+        links: {
+          opacity: 0.5
+        }
+      },
     }
   },
-  retina_detect: true
+  detectRetina: true
 });
