@@ -1,121 +1,190 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arthur | Portfolio</title>
-  <link rel="icon" type="image/x-icon" href="docs/img/Logo.png" />
-  <link rel="stylesheet" href="docs/css/index.css" />
-  
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link 
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&family=Work+Sans:wght@300;400&display=swap" 
-    rel="stylesheet" 
-  />
-</head>
-<body>
-  <!-- Particle background -->
-  <div id="particles-js"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arthur | Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="docs/img/Logo.png" />
+    <link rel="stylesheet" href="docs/css/index.css" />
 
-  <header>
-    <img src="docs/img/PFP.png" class="logo" alt="Logo" />
-    <h1>Welcome to my Portfolio!</h1>
-    <p>Aspiring IT Professional | Game Dev Enthusiast</p>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&family=Work+Sans:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Particle background -->
+    <div id="particles-js"></div>
 
-    <!-- Hamburger icon -->
-    <div class="hamburger" id="hamburger">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
+    <!-- Header -->
+    <header>
+      <img src="docs/img/PFP.png" class="logo" alt="Arthur Vipinosa logo" />
+      <h1>Welcome to my Portfolio!</h1>
+      <p>Aspiring IT Professional | Game Enthusiast</p>
 
-    <!-- Navigation -->
-    <nav id="navbar">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+      <!-- Hamburger icon -->
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navbar"
+        type="button"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-  <!-- About -->
-  <div class="container" id="about">
-    <h2>About Me</h2>
-    <p>
-      Hey there! The name's Arthur. I'm a fresh IT graduate exploring software
-      development and Unity game dev. I enjoy building creative projects and
-      learning new tools along the way.
-    </p>
-  </div>
+      <!-- Navigation -->
+      <nav id="navbar">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-  <!-- Projects -->
-  <div class="container" id="projects">
-    <h2>WIP Projects!</h2>
-    <div>
-      <h3>To-Do List Dashboard!</h3>
+    <!-- About -->
+    <section class="container" id="about">
+      <h2>About Me</h2>
       <p>
-		A simple dashboard with some features baked into it, such as the weather, news, hell, maybe even put a daily Wordle in there, who knows?
-		Skills Involved: HTML/CSS/JS (React, etc)
+        Hey there! The name's Arthur. I'm a fresh IT graduate exploring software
+        development and Unity game development. I enjoy building creative
+        projects and learning new tools along the way.
       </p>
-    </div>
-    <div>
-      <h3>Web-Based Minigame!</h3>
+    </section>
+
+    <!-- Projects -->
+    <section class="container" id="projects">
+      <h2>WIP Projects!</h2>
+
+      <div>
+        <h3>To-Do List Dashboard!</h3>
+        <p>
+          A simple dashboard with some features baked into it, such as the
+          weather, news, and maybe even a daily Wordle. Skills involved:
+          HTML/CSS/JS (and possibly React later on).
+        </p>
+      </div>
+
+      <div>
+        <h3>Web-Based Minigame!</h3>
+        <p>
+          Using APIs and other plugins, I'm planning to make a little game that
+          visitors can test right here on the website. Skills involved: Game
+          Design, HTML/CSS/JS.
+        </p>
+      </div>
+
+      <div>
+        <h3>[Large Project] Unity-based 2D Game</h3>
+        <p>
+          I'm planning to slowly learn the ropes of creating my own video game.
+          It's a large task, but it's something I'm genuinely passionate about.
+          Skills involved: Unity, C#, Game Development, and Game Design.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="container" id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Experienced: HTML/CSS, JavaScript, SQL</li>
+        <li>Currently learning: Unity/C#, GitHub, Postman</li>
+        <li>Agile tools: Jira, Confluence</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="container" id="contact">
+      <h2>Contact Me</h2>
+      <p class="contact-subtext">
+        Any questions? Or did something catch your eye?
+      </p>
+
+      <div class="contact-icons">
+        <div class="contact-item">
+          <a
+            href="https://github.com/yourusername"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="contact-icon-wrapper">
+              <img
+                src="docs/img/github.png"
+                alt="GitHub"
+                class="contact-icon"
+              />
+            </div>
+            <span class="contact-label">GitHub</span>
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <a
+            href="https://linkedin.com/in/yourusername"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="contact-icon-wrapper">
+              <img
+                src="docs/img/linkedin.png"
+                alt="LinkedIn"
+                class="contact-icon"
+              />
+            </div>
+            <span class="contact-label">LinkedIn</span>
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <a href="mailto:youremail@example.com">
+            <div class="contact-icon-wrapper">
+              <img src="docs/img/email.png" alt="Email" class="contact-icon" />
+            </div>
+            <span class="contact-label">Email</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <a href="docs/files/Arthur_Vipinosa_Resume.pdf" download>
+          <div class="contact-icon-wrapper">
+            <img src="docs/img/pdf.png" alt="Resume" class="contact-icon" />
+          </div>
+          <span class="contact-label">Resume</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
       <p>
-		Using APIs and other plugins, I'm planning to make a little game that you could test for yourself on this webpage right here!
-		Skill Involved: Game Design, HTML/CSS/JS
+        © 2026 Hosted on GitHub Pages | Built with ❤️, coffee, and
+        determination! | I appreciate you reading this part, but uh... there's
+        not much to see here yet!
       </p>
-    </div>
-	<div>
-      <h3>[Large Project] Unity-based 2D Game</h3>
-      <p>
-		I'm planning to slowly learn the ropes when it comes to creating my very own video game. This is, of course, a large task, but I will always work towards creating something
-		I'm passionate about!
-		Skills Involved: Unity, C#, Game Development, Game Design
-      </p>
-    </div>
-  </div>
+    </footer>
 
-  <!-- Skills -->
-  <div class="container" id="skills">
-    <h2>Skills</h2>
-    <ul>
-      <li>Experienced: HTML/CSS, JS, SQL</li>
-      <li>In the process of learning how to use: Unity/C#, GitHub, Postman</li>
-      <li>AGILE tools (Jira, Confluence)</li>
-    </ul>
-  </div>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <script src="docs/js/bg.js"></script>
+    <script>
+      const hamburger = document.querySelector("#hamburger");
+      const navLinks = document.querySelector("#navbar");
 
-  <!-- Contact -->
-  <div class="container" id="contact">
-    <h2>Contact</h2>
-	<div>
-      <h3>WIP</h3>
-      <p>
-		I'm supposed to put a contact sheet here, but I'm in the process of making the projects listed above! (I'll get to this I swear)
-      </p>
-    </div>
-  </div>
+      hamburger.addEventListener("click", () => {
+        const isExpanded = hamburger.getAttribute("aria-expanded") === "true";
 
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 Arthur Vipinosa | Built with ❤️, coffee, and determination!</p>
-  </footer>
-
-  <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
-  <script src="docs/js/bg.js"></script>
-
-  <script>
-const hamburger = document.querySelector('.hamburger');
-const navLinks = document.querySelector('#navbar');
-
-hamburger.addEventListener('click', () => {
-  hamburger.classList.toggle('active');
-  navLinks.classList.toggle('show');
-});
-
-  </script>
-</body>
+        hamburger.classList.toggle("active");
+        navLinks.classList.toggle("show");
+        hamburger.setAttribute("aria-expanded", String(!isExpanded));
+      });
+    </script>
+  </body>
 </html>
