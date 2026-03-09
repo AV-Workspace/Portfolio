@@ -1,33 +1,33 @@
 tsParticles.load("particles-js", {
   background: {
-    color: "transparent"
+    color: "transparent",
   },
   particles: {
     number: {
       value: 120,
       density: {
         enable: true,
-        area: 1000
-      }
+        area: 1000,
+      },
     },
     color: {
-      value: ["#00ffcc", "#00ccff", "#9900ff", "#ff33cc"]
+      value: ["#00ffcc", "#00ccff", "#9900ff", "#ff33cc"],
     },
     shape: {
-      type: "star"
+      type: "star",
     },
     opacity: {
       value: 0.5,
       random: {
         enable: true,
-        minimumValue: 0.2
+        minimumValue: 0.2,
       },
       animation: {
         enable: true,
         speed: 0.5,
         minimumValue: 0.1,
-        sync: false
-      }
+        sync: false,
+      },
     },
     size: {
       value: { min: 2, max: 4 },
@@ -35,34 +35,34 @@ tsParticles.load("particles-js", {
         enable: true,
         speed: 2,
         minimumValue: 1,
-        sync: false
-      }
+        sync: false,
+      },
     },
     move: {
-		enable: true,
-		speed: 1,
-		direction: "top",
-		random: true,
-		straight: false,
-	},
-links: {
-  enable: true,
-  distance: 80,     // how far apart particles can be and still connect
-  color: "random",  // line color
-  opacity: 0.4,      // line transparency
-  width: 2           // line thickness
-}
+      enable: true,
+      speed: 1,
+      direction: "top",
+      random: true,
+      straight: false,
+    },
+    links: {
+      enable: true,
+      distance: 80, // how far apart particles can be and still connect
+      color: "random", // line color
+      opacity: 0.4, // line transparency
+      width: 2, // line thickness
+    },
   },
   interactivity: {
     events: {
       onHover: {
         enable: true,
-        mode: ["bubble", "grab"]
+        mode: ["bubble", "grab"],
       },
       onClick: {
-        enable: false
+        enable: false,
       },
-      resize: true
+      resize: true,
     },
     modes: {
       bubble: {
@@ -70,15 +70,15 @@ links: {
         size: 8,
         duration: 2,
         opacity: 0.8,
-        speed: 2
+        speed: 2,
       },
       grab: {
         distance: 150,
         links: {
-          opacity: 0.5
-        }
+          opacity: 0.5,
+        },
       },
-    }
+    },
   },
-  detectRetina: true
+  detectRetina: true,
 });
